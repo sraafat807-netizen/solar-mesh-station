@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar Wi-Fi Mesh Station</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="header-main">
+        <div>
+          <h1>Solar Mesh Station</h1>
+          <p class="subtitle">Wi-Fi Mesh Repeater Network • Telemetry</p>
+        </div>
+
+        <div class="sync-status">
+          <span class="cloud-badge" title="Auto Sync Active">☁✓</span>
+          <span id="last-sync-text">Updated 0 seconds ago</span>
+          <button id="refresh-btn" class="icon-btn" title="Refresh Now">↻</button>
+        </div>
+      </div>
+
+      <!-- Summary & View Bar -->
+      <div class="control-bar">
+        <div class="view-label">
+          <span class="grid-icon">⊞</span>
+          <span>Grid View</span>
+        </div>
+
+        <div class="network-pills">
+          <span class="pill online-pill" id="online-count">Online: 0</span>
+          <span class="pill offline-pill" id="offline-count">Offline: 0</span>
+          <label class="auto-toggle">
+            <input type="checkbox" id="auto-refresh-toggle" checked />
+            <span>Auto (5s)</span>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Nodes Grid -->
+    <main id="nodes-grid" class="nodes-grid">
+      <!-- Node cards are rendered dynamically by script.js -->
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
